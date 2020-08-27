@@ -26,14 +26,21 @@ Les profils peuvent être désactivés via la paramètres suivant :
 * acces.enseignant.actif
 * acces.etudiant.actif
 
+
 Un utilisateur au profil 'etudiant' aura accès à son dossier.
+
 Un utilisateur au profil 'enseignant' ou 'admin' aura accès à l'écran de recherche et pour consulter tous les dossiers des comptes étudiants du LDAP
+
 Un  utilisateur au profil 'admin' aura également accès à la liste des utilisateurs connectés (via l'onglet 'Connexions') sur l'application.
 
 **Consulter un dossier**
 
 Un utilisateur au profil 'etudiant' a immédiatement accès à son dossier.
+
 Un utilisateur au profil 'enseignant' ou 'admin' peut consulter un dossier via l'écran de recherche ou en ajoutant le code apprenant de l'étudiant dans l'URL.
+
 Exemple : https://mdw-pegase.univ.fr/000000003
+
 Il est également possible de pointer directement sur un onglet du dossier.
+
 Exemple : https://mdw-pegase.univ.fr/coordonnees/000000003
