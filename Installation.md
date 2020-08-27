@@ -27,11 +27,16 @@ Les profils peuvent être désactivés via la paramètres suivant :
 * acces.etudiant.actif
 
 
-Un utilisateur au profil 'etudiant' aura accès à son dossier.
+Un utilisateur au profil 'etudiant' a accès à son dossier.
 
-Un utilisateur au profil 'enseignant' ou 'admin' aura accès à l'écran de recherche et pour consulter tous les dossiers des comptes étudiants du LDAP
+Un utilisateur au profil 'enseignant' ou 'admin' a accès à l'écran de recherche (désactivé par défaut) et peut consulter tous les dossiers
 
-Un  utilisateur au profil 'admin' aura également accès à la liste des utilisateurs connectés (via l'onglet 'Connexions') sur l'application.
+Un  utilisateur au profil 'admin' a également accès à la liste des utilisateurs connectés (via l'onglet 'Connexions') sur l'application.
+
+**Rechercher un dossier**
+
+Pour un utilisateur au profil 'enseignant' ou 'admin', il est possible de rechercher un dossier dans le LDAP via l'onglet 'Recherche'.
+Pour cela il faut activer l'onglet via le paramètre 'recherche.actif' dans application.properties.
 
 **Consulter un dossier**
 
