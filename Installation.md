@@ -15,6 +15,7 @@ Si vous ne possédez pas ce fichier, il peut être généré à partir du code s
 6. Dans un navigateur, se rendre à l'url indiquée dans la paramètre "app.url" (renseigné dans application.properties)
 
 **Profils**
+
 MonDossierWeb identifie 3 profils d'utilisateur : admin, enseignant, étudiant.
 Ces profils sont déterminés grâce aux paramètres suivant de application.properties :
 * app.superadmins : liste des logins admin séparés par une virgule
@@ -30,6 +31,7 @@ Un utilisateur au profil 'enseignant' ou 'admin' aura accès à l'écran de rech
 Un  utilisateur au profil 'admin' aura également accès à la liste des utilisateurs connectés (via l'onglet 'Connexions') sur l'application.
 
 **Consulter un dossier**
+
 Un utilisateur au profil 'etudiant' a immédiatement accès à son dossier.
 Un utilisateur au profil 'enseignant' ou 'admin' peut consulter un dossier via l'écran de recherche ou en ajoutant le code apprenant de l'étudiant dans l'URL.
 Exemple : https://mdw-pegase.univ.fr/000000003
