@@ -13,7 +13,7 @@ Si vous ne possédez pas ce fichier, il peut être généré à partir du code s
 4. Configurer l'application dans le fichier application.properties créé.
 5. Déplacer le répertoire de l'application dans le dossier webapps de Tomcat ou configurer ce dernier pour ajouter le context dans server.xml
 6. Démarrer le Tomcat
-7. Dans un navigateur, se rendre à l'url indiquée dans la paramètre "app.url" (renseigné dans application.properties)
+7. Dans un navigateur, se rendre à l'url indiquée dans le paramètre "app.url" (renseigné dans application.properties)
 
 **Profils**
 
