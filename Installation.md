@@ -1,5 +1,5 @@
 L'installation s'effectue à partir du fichier war de l'application.
-Si vous ne possédez pas ce fichier, il peut être généré à partir du code source disponible sur github, en suivant le README.
+Si vous ne possédez pas ce fichier, il peut être généré à partir du code source disponible sur github, en suivant le [README](https://github.com/EsupPortail/esup-mdw-pegase).
 
 **Pré-requis**
 * Java >= 11
