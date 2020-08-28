@@ -23,7 +23,7 @@ Ces profils sont déterminés grâce aux paramètres suivant de application.prop
 * ldap.filtre.etudiant : filtre ldap identifiant  les comptes ayant un profil 'étudiant' dans MonDossierWeb
 * ldap.filtre.enseignant : filtre ldap identifiant les comptes ayant un profil 'enseignant' dans MonDossierWeb
 
-Les profils peuvent être désactivés via la paramètres suivant : 
+Les profils peuvent être désactivés via les paramètres suivant : 
 * acces.enseignant.actif
 * acces.etudiant.actif
 
